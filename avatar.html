@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Roblox Avatar | Moon</title>
+    <link rel="stylesheet" href="creations.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MOON<span>.</span></div>
+        <a href="creations.html">← Back to Creations</a>
+    </nav>
+
+    <main class="avatar-detail">
+        <p class="intro">GAMING / ROBLOX</p>
+        <h1>My Roblox Avatar.</h1>
+        <p>A closer look at my gaming identity.</p>
+
+       <div class="portrait-gallery">
+
+    <!-- Main image -->
+    <div class="portrait-image-wrap">
+
+        <button id="prevImage" class="gallery-arrow">←</button>
+
+        <img
+            id="mainAvatarImage"
+            class="avatar-image"
+            src="images/avatar-front.png"
+            alt="My Avatar"
+        >
+
+        <button id="nextImage" class="gallery-arrow">→</button>
+
+    </div>
+
+    <!-- Images on the right -->
+    <div class="gallery-thumbnails avatar-thumbnails">
+
+        <button class="thumbnail active" data-index="0">
+            <img src="images/avatar-front.png" alt="Front">
+        </button>
+
+        <button class="thumbnail" data-index="1">
+            <img src="images/avatar-left.png" alt="Left">
+        </button>
+
+        <button class="thumbnail" data-index="2">
+            <img src="images/avatar-right.png" alt="Right">
+        </button>
+
+        <button class="thumbnail" data-index="3">
+            <img src="images/avatar-back.png" alt="Back">
+        </button>
+
+    </div>
+
+</div>
+    </main>
+<script src="gallery.js"></script>
+</body>
+</html>

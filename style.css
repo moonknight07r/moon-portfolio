@@ -1,0 +1,103 @@
+
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Whole webpage */
+body {
+    background: #010116;
+    color: #7d3de3;
+    font-family: Arial, sans-serif;
+    padding: 0 8%;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+/* Logo */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #5588ff;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #999999;
+    text-decoration: none;
+}
+
+/* Hero section */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.intro {
+    color: #5588ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 76px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #aaaaaa;
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.description {
+    color: #888888;
+    margin-top: 20px;
+    line-height: 1.8;
+    max-width: 480px;
+}
+/*button*/
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 24px;
+    background: #5588ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.button:hover {
+    background: #376bea;
+    transform: translateY(-3px);
+}
+
+.button:active {
+    transform: translateY(2px) scale(0.97);
+}
+
+/* Projects */
+.projects {
+    padding: 60px 0;
+}
